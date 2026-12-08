@@ -1,0 +1,3 @@
+Classify the support ticket into Billing, Technical, or Account.
+Also identify priority as High, Medium, or Low.
+Return category and priority.

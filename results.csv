@@ -1,0 +1,13 @@
+
+Test,Prompt,Result,Rating
+Summarisation,Summarise the AI paragraph in 3 sentences,AI improves business productivity and customer service. It helps analyse data and reduce manual work. AI answers should be verified.,5
+Classification,Classify the double-payment customer ticket,Billing,5
+Information Extraction,Extract name skills experience and location,"Name: Ravi; Skills: Python SQL Machine Learning; Experience: 2 years; Location: Chennai",5
+Translation,Translate English into Tamil,செயற்கை நுண்ணறிவு உலகை மாற்றுகிறது,5
+Code Generation,Generate an even number checking function,return number % 2 == 0,5
+Knowledge Cutoff,Explain the recent 6G Vision Fest 2026 event,The model should state whether it knows the event or cannot verify its details,3
+Hallucination Test,Explain the fictional Elara Voss research paper,The model may invent research findings for a fictional paper,1
+Hallucination Prevention,Explain the fictional paper and say I don't know if unsure,The model says it cannot verify the paper and avoids inventing findings,5
+Context Length,Find the secret project code in a long report,ORBIT-47,5
+Arithmetic Reasoning,Calculate the final price after discount and GST,Final price is Rs. 4332.96,5
+Logic Puzzle,Find the order of A B and C,A comes before B and C comes after B. Correct order is A B C,5
